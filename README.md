@@ -16,5 +16,3 @@ https://github.com/bluedream-apps/DesertPilot/releases/latest/download/DesertPil
 كل إصدار موقّع بمفتاح الإنتاج نفسه. بصمة شهادة التوقيع (SHA-256):
 `be95dcb522dbbba36619cf95ec0e6d9ec5750f98b9aa76c32dd3f2ee3256aeb4`
 
-## تنبيه
-لا تستخدم الشاشة أثناء القيادة.
